@@ -20,7 +20,6 @@ No fancy intro. Just code, tools, and notes.
 ![C](https://img.shields.io/badge/C-%2300599C.svg?style=flat-square&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-%2300599C.svg?style=flat-square&logo=c%2B%2B&logoColor=white)
 ![Lua](https://img.shields.io/badge/Lua-%232C2D72.svg?style=flat-square&logo=lua&logoColor=white)
-![Radare2](https://img.shields.io/badge/radare2-%23B30000.svg?style=flat-square&logo=radare2&logoColor=white)
 
 ## Find stuff
 
